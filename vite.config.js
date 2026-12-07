@@ -1,5 +1,6 @@
 import { defineConfig } from 'vite';
-git init
-git branch -M main
-git add .
-git commit -m "Initial commit: KAIMYNAS.LT"
+import react from '@vitejs/plugin-react';
+
+export default defineConfig({
+  plugins: [react()],
+});
