@@ -621,7 +621,6 @@ export default function App() {
                       <Pin background="#2563EB" borderColor="#FFFFFF" glyphColor="#FFFFFF" />
                     </AdvancedMarker>
                   ))}
-                </Map>
               </APIProvider>
             )}
 
